@@ -194,6 +194,7 @@ The detailed findings, supporting figures, business implications and recommendat
 ## 11. Repository Structure
 
 ```text
+
 Verdana-Global-FMCG-Business-Intelligence/
 │
 ├── README.md
@@ -217,10 +218,11 @@ Verdana-Global-FMCG-Business-Intelligence/
 │   └── 06_Strategic_Business_Intelligence.png
 │
 ├── Data/
+│   ├── README.md
 │   └── Data_Dictionary.xlsx
 │
 └── PowerBI/
-    └── Verdana_Global.pbix
+    └── README.md
 ```
 
 ## 12. Skills Demonstrated
